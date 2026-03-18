@@ -1,8 +1,13 @@
 import requests
+import os
+from dotenv import load_dotenv
+
+load_dotenv('keys.env')
 
 CITY_NAME = "London"
-OPENWEATHERMAP_API = "e7d1964a39564de4eebceb8a3ff369c2"
-DICTIONARY_API = "a783099c-19e4-46b0-a710-1eb240b5fed7"
+OPENWEATHERMAP_API = os.getenv("OPENWEATHERMAP_API")
+DICTIONARY_API = os.getenv("DICTIONARY_API")
+
 
 
 def get_lat_and_lon():
